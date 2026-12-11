@@ -2,6 +2,10 @@
 
 This repository explores recursive complex-domain transformations based on a zeta-inspired kernel, and includes a learned surrogate model for faster plotting and parameter sweeps.
 
+## Interactive view
+
+[Open the Zeta Branching exhibit](<https://encapsulatorp.com/interactive/?topic=zeta-branching>) to explore it in your browser.
+
 ## 3D intuition
 
 The visual below gives a quick intuition for how the transformed complex response can be interpreted as a surface over the complex plane:
