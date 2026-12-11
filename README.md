@@ -6,15 +6,13 @@ This repository explores recursive complex-domain transformations based on a zet
 
 [Open the Zeta Branching exhibit](<https://encapsulatorp.com/interactive/?topic=zeta-branching>) to explore it in your browser.
 
-## 3D intuition
+## Logistic hotspots
 
-The visual below gives a quick intuition for how the transformed complex response can be interpreted as a surface over the complex plane:
+![Two contour maps of the final logistic factor for α = 1 and α = 2, with two sampled peaks labelled on each map](outputs/zeta_branching_logistic_hotspots.svg)
 
-![3D conceptual surface of zeta branching response](outputs/zeta_3d_concept_surface.svg)
+Color encodes the magnitude of the final logistic factor `|r|` on a shared log scale. The panels use the exhibit presets: three iterations for α = 1 and two for α = 2, with `a = 0`, `b = 1.25`, `λ = 1`, and `N = 3`.
 
-- Horizontal plane: input complex plane coordinates `(Re(z), Im(z))`
-- Surface height: transformed response level
-- Surface color: response magnitude intensity
+Numbered markers identify the two strongest interior grid peaks for each exponent after accounting for symmetry and requiring at least 0.35 separation. Each panel samples a 481 × 481 grid over `[-3, 3] × [-3, 3]`. Hollow rings indicate symmetric counterparts.
 
 ## Folder layout
 
