@@ -83,3 +83,12 @@ python scripts/navier_stokes_branching.py --skip-show
 - Existing generated artifacts were moved into `models/` and `outputs/`.
 - Scripts were updated to use project-root-relative paths, so they keep working after the reorganization.
 - If `ffmpeg` is unavailable, animation export falls back to GIF when possible.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Research notes, proofs and
+figures are released under [CC BY 4.0](LICENSE-CONTENT.md).
+
+<img src="https://raw.githubusercontent.com/EncapsulatorP/EncapsulatorP.github.io/main/assets/onionline.svg" width="420" alt="Onionline: a wireframe torus turns into an onion and then into a Klein bottle. Free the onions from the torus.">
+
+<sub>The “onionline” mark is decorative project artwork and does not modify or restrict either licence.</sub>
